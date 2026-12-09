@@ -204,57 +204,7 @@ button {
 }
 
 /* Mobile layout */
-@media (max-width: 768px) {
-    .home {
-        min-height: 650px;
-        height: 100vh;
-    }
 
-    .navbar {
-        top: 20px;
-        left: 4%;
-        width: 92%;
-        gap: 8px;
-    }
-
-    .navbar a {
-        font-size: 20px;
-    }
-
-    .home-name {
-        top: 25%;
-        left: 5%;
-        right: 5%;
-        font-size: clamp(13px, 3vw, 20px);
-    }
-
-    .home-title {
-        top: 36%;
-        left: 2%;
-        width: 96%;
-        font-size: 17vw;
-        letter-spacing: -5px;
-    }
-
-    .home-photo {
-        height: 75%;
-        max-width: 75%;
-    }
-
-    .home-intro {
-        bottom: 5%;
-        left: 5%;
-        width: 45%;
-        font-size: 10px;
-    }
-
-    .home-socials {
-        bottom: 6%;
-        right: 5%;
-        gap: 12px;
-        font-size: 19px;
-    }
-}
 
 /* =========================
    ABOUT PAGE
@@ -527,60 +477,7 @@ footer {
    RESPONSIVE DESIGN
 ========================= */
 
-@media (max-width: 768px) {
 
-    .navbar {
-        gap: 18px;
-        padding: 20px 5%;
-    }
-
-    .navbar a {
-        font-size: 10px;
-    }
-
-    .home {
-        flex-direction: column-reverse;
-        text-align: center;
-        padding: 40px 7%;
-    }
-
-    .home-photo {
-        width: 250px;
-        height: 320px;
-    }
-
-    .home-socials {
-        justify-content: center;
-    }
-
-    .section {
-        padding: 45px 7%;
-    }
-
-    .about-content {
-        grid-template-columns: 1fr;
-    }
-
-    .about-image {
-        max-width: 300px;
-        margin: auto;
-    }
-
-    .skills-grid,
-    .highlights-grid,
-    .portfolio-gallery {
-        grid-template-columns: 1fr;
-    }
-
-    .portfolio-gallery img {
-        height: 250px;
-    }
-
-    .contact-details {
-        flex-direction: column;
-    }
-
-}
 
 /* FIX: REMOVE PERSONAL HIGHLIGHT CARDS */
 
@@ -608,12 +505,7 @@ footer {
     color: #39332F !important;
 }
 
-@media (max-width: 768px) {
-    .highlights-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
 
-}
 /* SKILLS PAGE - CANVA SHAPES */
 
 .skill-card {
@@ -741,20 +633,7 @@ footer {
 
 /* Mobile */
 
-@media (max-width: 768px) {
-    .portfolio-layout {
-        grid-template-columns: 1fr;
-    }
 
-    .portfolio-side img {
-        height: auto;
-        flex: none;
-    }
-
-    .portfolio-description h1 {
-        font-size: 32px;
-    }
-}
 
 /* PORTFOLIO PROJECT TITLES */
 
@@ -846,14 +725,7 @@ footer {
     white-space: nowrap;
 }
 
-@media (max-width: 768px) {
-    .home-title {
-        font-size: 13vw !important;
-        letter-spacing: -4px !important;
-        width: 96% !important;
-        left: 2% !important;
-    }
-}
+
 
 /* HOME PAGE - PORTFOLIO TITLE SIZE ADJUSTMENT */
 
@@ -865,12 +737,7 @@ footer {
     white-space: nowrap;
 }
 
-@media (max-width: 768px) {
-    .home-title {
-        font-size: 15vw !important;
-        letter-spacing: -4px !important;
-    }
-}
+
 
 /* ADJUST NAME POSITION ONLY */
 
@@ -893,8 +760,14 @@ footer {
    FINAL MOBILE FIX - HOME PAGE
 ========================================= */
 
+/* =========================================
+   RESPONSIVE DESIGN
+   One consolidated mobile layout
+========================================= */
+
 @media screen and (max-width: 768px) {
 
+    /* Navigation */
     header {
         position: absolute;
         top: 0;
@@ -905,22 +778,24 @@ footer {
 
     .navbar {
         position: absolute !important;
-        top: 22px !important;
+        top: 20px !important;
         left: 5% !important;
         width: 90% !important;
         display: flex !important;
         justify-content: space-between !important;
         align-items: center !important;
+        flex-wrap: nowrap !important;
         gap: 5px !important;
         padding: 0 !important;
     }
 
     .navbar a {
-        font-size: clamp(9px, 2.4vw, 12px) !important;
-        white-space: nowrap;
+        font-size: clamp(8px, 2.4vw, 12px) !important;
         letter-spacing: 0 !important;
+        white-space: nowrap;
     }
 
+    /* Home page: stacked layout on phones */
     .home {
         position: relative !important;
         display: flex !important;
@@ -928,9 +803,9 @@ footer {
         align-items: center !important;
         width: 100% !important;
         height: auto !important;
-        min-height: 100svh !important;
+        min-height: 100vh !important;
         max-height: none !important;
-        padding: 125px 6% 35px !important;
+        padding: 105px 6% 30px !important;
         overflow: hidden !important;
         gap: 0 !important;
     }
@@ -943,8 +818,9 @@ footer {
         width: 100% !important;
         display: flex !important;
         justify-content: space-between !important;
+        align-items: center !important;
         font-size: clamp(12px, 3.2vw, 17px) !important;
-        margin-bottom: 45px !important;
+        margin: 0 0 24px !important;
         order: 1;
     }
 
@@ -953,12 +829,12 @@ footer {
         top: auto !important;
         left: auto !important;
         width: 100% !important;
-        font-size: clamp(48px, 13vw, 88px) !important;
+        font-size: clamp(46px, 12.5vw, 86px) !important;
         letter-spacing: -3px !important;
         line-height: 1 !important;
         text-align: center !important;
         white-space: nowrap !important;
-        margin: 0 0 25px !important;
+        margin: 0 0 18px !important;
         order: 2;
     }
 
@@ -968,12 +844,12 @@ footer {
         bottom: auto !important;
         left: auto !important;
         transform: none !important;
-        width: min(78%, 340px) !important;
+        width: min(78%, 320px) !important;
         max-width: 100% !important;
         height: auto !important;
         object-fit: contain !important;
         object-position: center bottom !important;
-        margin: 0 auto 20px !important;
+        margin: 0 auto 18px !important;
         order: 3;
     }
 
@@ -983,11 +859,11 @@ footer {
         bottom: auto !important;
         left: auto !important;
         width: 100% !important;
-        max-width: 400px !important;
+        max-width: 420px !important;
         font-size: 13px !important;
         line-height: 1.6 !important;
         text-align: center !important;
-        margin: 0 auto 20px !important;
+        margin: 0 auto 18px !important;
         order: 4;
     }
 
@@ -1000,15 +876,99 @@ footer {
         display: flex !important;
         justify-content: center !important;
         align-items: center !important;
-        gap: 25px !important;
-        font-size: 25px !important;
+        gap: 22px !important;
+        font-size: 24px !important;
         margin: 0 auto !important;
         order: 5;
     }
 
+    /* Shared sections */
+    .section {
+        min-height: auto;
+        padding: 45px 7%;
+    }
+
+    /* About page */
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .about-image {
+        max-width: 300px;
+        margin: 0 auto;
+    }
+
+    .highlights-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 20px;
+    }
+
+    /* Skills page */
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Portfolio page */
+    .portfolio-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .portfolio-layout {
+        width: 100%;
+        grid-template-columns: 1fr;
+    }
+
+    .portfolio-side {
+        display: flex !important;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .portfolio-side img,
+    .project-item img {
+        width: 100%;
+        height: auto;
+        flex: none;
+    }
+
+    .portfolio-description h1 {
+        font-size: 32px;
+    }
+
+    /* Contact page */
+    .contact-details {
+        flex-direction: column;
+    }
+
+    .thank-you h1 {
+        white-space: normal;
+    }
+
+    /* Footer */
     footer {
         position: relative;
         padding: 15px 8px;
         text-align: center;
+    }
+}
+
+/* Very small phones */
+@media screen and (max-width: 380px) {
+    .navbar {
+        gap: 3px !important;
+    }
+
+    .navbar a {
+        font-size: 8px !important;
+    }
+
+    .home-title {
+        font-size: 11.5vw !important;
+        letter-spacing: -2px !important;
+    }
+
+    .home-name {
+        font-size: 11px !important;
     }
 }
